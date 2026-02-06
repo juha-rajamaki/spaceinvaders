@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Space Invaders</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="game-header">
+            <div class="score">SCORE: <span id="score">0</span></div>
+            <div class="high-score">HI-SCORE: <span id="highScore">0</span></div>
+            <div class="lives">LIVES: <span id="lives">3</span></div>
+        </div>
+        <canvas id="gameCanvas"></canvas>
+        <div class="game-info">
+            <p>Arrow Keys: Move | Spacebar: Shoot | Enter: Start/Restart</p>
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>

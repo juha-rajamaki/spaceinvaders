@@ -1,0 +1,43 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #000;
+    color: #0f0;
+    font-family: 'Courier New', monospace;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    overflow: hidden;
+}
+
+.game-container {
+    text-align: center;
+}
+
+.game-header {
+    display: flex;
+    justify-content: space-between;
+    width: 800px;
+    margin-bottom: 10px;
+    padding: 10px;
+    font-size: 18px;
+    background-color: #111;
+    border: 2px solid #0f0;
+}
+
+#gameCanvas {
+    border: 2px solid #0f0;
+    background-color: #000;
+    display: block;
+}
+
+.game-info {
+    margin-top: 10px;
+    font-size: 14px;
+    color: #0f0;
+}
